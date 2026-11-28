@@ -653,3 +653,26 @@ This file contains **100 intermediate-level practice questions** for Logical Rea
     **Solution**:  
     6:00 points right. 90° counterclockwise: right to up (3:00).  
     **Answer**: 3:00
+
+## Bonus puzzle — The college fair
+
+Five stalls stand in a row. Each hosts one activity: chess, music, origami, quiz or rangoli. The chess stall is exactly two positions to the right of origami (one stall lies between them). Music is immediately to the right of rangoli.
+
+1. Which positions could the quiz stall occupy?
+2. You may ask the organiser one yes-or-no question **about music**. Which question would tell you the quiz stall's exact position?
+
+<details><summary>Show the reasoning</summary>
+
+Number the stalls 1 to 5 from the left. Origami can only be in stall 1, 2 or 3.
+
+| Origami | Chess | What happens to rangoli and music? | Quiz |
+| --- | --- | --- | --- |
+| 1 | 3 | The only consecutive free stalls are 4 and 5. | 2 |
+| 2 | 4 | Free stalls 1, 3 and 5 have no consecutive pair. | Impossible |
+| 3 | 5 | The only consecutive free stalls are 1 and 2. | 4 |
+
+Ask **“Is music in the last stall?”** A yes puts the quiz in stall 2. A no puts it in stall 4. The two possible orders, read left to right, are origami–quiz–chess–rangoli–music and rangoli–music–origami–quiz–chess.
+
+</details>
+
+Original puzzle by ModuMath.
